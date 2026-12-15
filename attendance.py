@@ -105,14 +105,7 @@ class AttendanceManager:
             elif status == 'Half Day':
                absent_days += 0.5
         return absent_days
-if __name__ == "__main__":
-    att = AttendanceManager()
-    att.mark_attendance(1, "2026-12-01", "Present")
-    att.mark_attendance(1, "2026-12-02", "Half Day")
-    att.mark_attendance(1, "2026-12-01", "Present")
-    att.view_attendance(1)
-    print("Present Days:", att.calculate_present_days(1, 12, 2026))
-    print("Absent Days:", att.calculate_absent_days(1, 12, 2026))
+
 
             
 

@@ -57,10 +57,5 @@ class BonusManager:
         finally:
             cur.close()
             con.close()
-if __name__ == "__main__":
-    bm = BonusManager()
-    bm.add_bonus(1, "Performance Bonus", 5000, 12, 2026, "Q4 Target Achieved")
-    bm.view_bonuses(1)
-    print("Total Bonus:", bm.get_total_bonus(1, 12, 2026))
 
 

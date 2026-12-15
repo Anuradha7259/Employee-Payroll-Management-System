@@ -114,11 +114,7 @@ class EmployeeManager:
         finally:
             cur.close()
             con.close()
-if __name__ == "__main__":
-    emp = EmployeeManager()
-    emp.search_employee("Anuradha")
-    emp.update_employee(1, "Senior Data Analyst", 35000, "Pune")
-    emp.view_employee()
+
 
 
 

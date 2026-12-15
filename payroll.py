@@ -114,10 +114,4 @@ class PayrollManager:
         finally:
             cur.close()
             con.close()
-if __name__ == "__main__":
-    pm = PayrollManager()
-    pm.generate_payroll(1, 12, 2026) 
-    pm.generate_payroll(1, 12, 2026) 
-    pm.mark_salary_paid(1) 
-    pm.view_payroll(1) 
-    print(pm.calculate_salary(1, 12, 2026))
+

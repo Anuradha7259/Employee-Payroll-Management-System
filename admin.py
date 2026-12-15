@@ -39,8 +39,6 @@ class AdminManager:
         finally:
             cur.close()
             con.close()
-if __name__ == "__main__":
-    admin = AdminManager()
-    admin.login()
+
         
 

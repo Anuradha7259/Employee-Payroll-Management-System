@@ -57,10 +57,5 @@ class DeductionManager:
         finally:
             cur.close()
             con.close()
-if __name__ == "__main__":
-    dm = DeductionManager()
-    dm.add_deduction(1, "Late Penalty", 500, 12, 2026, "Late arrivals in Dec")
-    dm.view_deductions(1)
-    print("Total Deduction:", dm.get_total_deduction(1, 12, 2026))
 
     
